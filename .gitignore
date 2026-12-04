@@ -1,0 +1,3 @@
+# Temporary runtime artifacts & test outputs
+*.tmp
+artifacts/test_workspace/
